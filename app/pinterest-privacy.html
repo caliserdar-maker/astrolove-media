@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AstroLoveArt Pin Scheduler Privacy Policy</title>
+<title>AstroLoveArt Scheduler Privacy Policy</title>
 <style>
   body { font-family: Georgia, "Times New Roman", serif; max-width: 680px; margin: 48px auto; padding: 0 16px; color: #1c1c28; background: #faf8f3; line-height: 1.6; }
   h1 { font-weight: normal; font-size: 1.8em; margin-bottom: 0.2em; }
@@ -15,27 +15,33 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="alt">AstroLoveArt Pin Scheduler. Effective date: December 10, 2026.</p>
+<p class="alt">AstroLoveArt Scheduler. Effective date: December 10, 2026.</p>
 
 <h2>Who uses this app</h2>
-<p>AstroLoveArt Pin Scheduler is an internal tool of AstroLoveArt, an Etsy shop (<a href="https://www.etsy.com/shop/AstroLoveArt">etsy.com/shop/AstroLoveArt</a>). It uses the Pinterest API to create and schedule Pins on the shop's own Pinterest account. Only the shop's own Pinterest account is connected to it. It is not offered to the public and no other person can connect an account to it.</p>
+<p>AstroLoveArt Scheduler is an internal tool of AstroLoveArt, an Etsy shop (<a href="https://www.etsy.com/shop/AstroLoveArt">etsy.com/shop/AstroLoveArt</a>). It uses the Pinterest API to create and schedule Pins on the shop's own Pinterest account. Only the shop's own Pinterest account is connected to it. It is not offered to the public and no other person can connect an account to it.</p>
 
 <h2>What data the app accesses</h2>
+<p>The app asks Pinterest only for these permissions, and uses each one as follows:</p>
 <ul>
-  <li>Basic information of the shop's own Pinterest account (account name and identifier), needed to publish to it.</li>
-  <li>The boards and Pins of the shop's own account, so that each new Pin is saved to the right board and is not posted twice.</li>
-  <li>The identifiers of the Pins that the app creates, and the statistics of those Pins (for example impressions and saves) if the shop reads them.</li>
+  <li>Read account information (user_accounts:read): the name and identifier of the shop's own account, to confirm that it publishes to the right account.</li>
+  <li>Read boards (boards:read): the boards of the shop's own account, to save each new Pin to the right board.</li>
+  <li>Read Pins (pins:read): the shop's own Pins and their statistics (for example impressions and saves), so that a Pin is not posted twice and the shop can see how its Pins perform.</li>
+  <li>Create Pins (pins:write): to create the shop's own Pins (images or videos made by the shop, with a title, a description and a link to the shop's Etsy listing).</li>
 </ul>
 <p>The app does not read messages, does not collect data about followers or other Pinterest users, and does not access any account other than the shop's own.</p>
 
 <h2>How the data is used and shared</h2>
-<p>The data is used only to create and schedule the shop's own Pins (images, videos, titles, descriptions and links to the shop's Etsy listings) and to measure how those Pins perform. It is not sold, not shared with third parties, not used for advertising and not used to train AI or machine learning models.</p>
+<p>The data is used only to create and schedule the shop's own Pins and to measure how those Pins perform. It is not sold, not shared with third parties, not used for advertising and not used to train AI or machine learning models.</p>
 
-<h2>Storage and retention</h2>
-<p>The access credentials that Pinterest issues are kept as encrypted secrets in the shop's automation environment and are used only by the shop's own automated jobs. A record of the Pins the app created (Pin identifier, board, date) is kept in the shop's private storage while the tool is in use. When the shop stops using the tool or removes its access, the credentials are deleted and the Pin records are deleted within 30 days.</p>
+<h2>What is stored, where, and for how long</h2>
+<ul>
+  <li>Access credentials: the access credentials that Pinterest issues are kept in the shop's private cloud storage and in encrypted secrets of the shop's automation environment. They are used only by the shop's own automated jobs.</li>
+  <li>Pin records: for each Pin the app creates, the Pin identifier, the board identifier and the date are kept in the shop's private storage. Other information is read from the API each time it is needed and is not stored.</li>
+</ul>
+<p>Nothing is deleted automatically. When access is removed, or when a deletion request is received, the credentials and the Pin records are deleted manually within 30 days at the latest.</p>
 
-<h2>Removing access</h2>
-<p>The owner of the connected Pinterest account can remove the app's access at any time in the Pinterest account settings, under the apps that have access to the account.</p>
+<h2>Removing access and deleting data</h2>
+<p>The owner of the connected Pinterest account can remove the app's access at any time in the Pinterest account settings. Deletion requests can be sent as a message through our Etsy shop; they are completed within 30 days at the latest.</p>
 
 <h2>Contact</h2>
 <p>Questions about this policy can be sent through our Etsy shop: <a href="https://www.etsy.com/shop/AstroLoveArt">https://www.etsy.com/shop/AstroLoveArt</a></p>
